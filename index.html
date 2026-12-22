@@ -82,6 +82,7 @@
       <a href="#pricing">Pricing</a>
       <a href="#ai">AI Tools</a>
       <a href="#about">About</a>
+      <a href="#firms">For CPA Firms</a>
       <a href="#book">Book a Call</a>
     </nav>
   </div>
@@ -190,6 +191,21 @@
   </div>
 </section>
 
+
+<section id="firms" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="inner" style="max-width:1080px;margin:0 auto;padding:56px 24px">
+    <h2 style="font-size:1.8rem;margin-bottom:10px">For CPA firms: overflow tax-season capacity</h2>
+    <p style="max-width:720px;color:var(--ink2)">Running a practice and drowning in January? I take returns off your plate &mdash; prepared in your software or mine, workpapers included, under your review.</p>
+    <ul style="margin:16px 0 0 20px;color:var(--ink2);line-height:1.9">
+      <li>Individual (1040), C corp (1120), S corp (1120S), partnership (1065)</li>
+      <li>Active IRS PTIN &middot; 70+ returns filed &middot; MBA (Finance, UIUC Gies) + MS Accountancy/Taxation in progress</li>
+      <li>Season Jan&nbsp;15&nbsp;&ndash;&nbsp;Apr&nbsp;15, 2027 &mdash; extendable into extension season</li>
+      <li>Per-return or hourly &mdash; whatever fits your margin model</li>
+    </ul>
+    <p style="margin-top:20px"><a class="btn" id="cta-firm" href="mailto:worotax.co@gmail.com?subject=Overflow%20prep%20capacity%20for%202027">Ask about 2027 season capacity</a></p>
+  </div>
+</section>
+
 <div class="book" id="book">
   <div class="inner">
     <div>
@@ -204,8 +220,26 @@
 <footer>
   <div class="foot">
     <div><strong>Woro Tax and Accounting</strong> · Spring, TX · Serving clients remotely, nationwide</div>
-    <div>worotax.co@gmail.com · (847) 528-0491</div>
+    <div><a href="mailto:worotax.co@gmail.com" style="color:#c9d6e4">worotax.co@gmail.com</a> · (847) 528-0491</div>
   </div>
 </footer>
+
+<script>
+// Free channel tracking: folds ?utm_source=...&utm_campaign=... from the URL
+// into the mailto subject so inbound emails self-identify their channel.
+(function(){
+  try{
+    var p = new URLSearchParams(location.search);
+    var tag = [p.get('utm_source'), p.get('utm_campaign')].filter(Boolean).join('/');
+    if(!tag) return;
+    document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){
+      if(a.href.indexOf('subject=') === -1){
+        a.href = a.href + (a.href.indexOf('?') === -1 ? '?subject=Inquiry' : '&subject=Inquiry');
+      }
+      a.href = a.href.replace(/subject=([^&]*)/, 'subject=$1 [' + encodeURIComponent(tag) + ']');
+    });
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
