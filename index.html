@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Woro Tax and Accounting — Books, Taxes &amp; Financial Clarity for Small Business</title>
-<meta name="description" content="Independent accounting practice in Spring, TX serving clients nationwide. Bookkeeping, tax preparation, financial analysis, and AI implementation for small businesses. Remote.">
+<meta name="description" content="Independent accounting practice in Spring, TX serving clients nationwide. Bookkeeping, tax preparation, financial analysis, AI implementation, and tax-sale fund recovery for small businesses and individuals. Remote.">
 <style>
   :root{
     --navy:#0e2a47; --navy-d:#091d33; --navy-l:#1c3f66;
@@ -79,10 +79,10 @@
     <a class="logo" href="#top">Woro <span>Tax &amp; Accounting</span></a>
     <nav class="sans">
       <a href="#services">Services</a>
+      <a href="#recovery">Fund Recovery</a>
       <a href="#pricing">Pricing</a>
       <a href="#ai">AI Tools</a>
       <a href="#about">About</a>
-      <a href="#firms">For CPA Firms</a>
       <a href="#book">Book a Call</a>
     </nav>
   </div>
@@ -125,6 +125,17 @@
     <div class="svc"><h3>Startup Financial Plan</h3><div class="price">from $750</div><p>Pro forma models, cash-flow forecasts, break-even analysis, and an entity/structure recommendation before you launch.</p></div>
     <div class="svc"><h3>AI Setup for Your Business</h3><div class="price">from $400</div><p>AI implemented for YOUR workflows, not toy demos: audit, tool setup, prompt library, and working automations &amp; agents with guardrails. I run my own practice on this stack.</p></div>
   </div>
+</section>
+
+<section id="recovery">
+  <h2>Fund Recovery — money you didn't know you had</h2>
+  <p class="sub">When a property is sold at a county tax foreclosure auction for more than was owed, the leftover money — the "overage" — is held for the former owner. Most people never hear about it. The county doesn't advertise it, and if nobody claims the funds, they're gone for good.</p>
+  <div class="grid sans">
+    <div class="svc"><h3>We audit the records</h3><div class="price">No cost to check</div><p>We pull the county's foreclosure and overage records, match them to real people, and trace down owners the government never contacted.</p></div>
+    <div class="svc"><h3>We do all the work</h3><div class="price">You sign, we run</div><p>Verification, claim paperwork, notarization, and follow-up with the agency holding the funds — handled start to finish.</p></div>
+    <div class="svc"><h3>You only pay if you're paid</h3><div class="price">Contingency — nothing upfront</div><p>No recovery, no fee. Ever. If we find funds owed to you, we'll tell you exactly what you'd keep before you sign anything.</p></div>
+  </div>
+  <p class="sub" style="margin-top:22px">Former homeowners, heirs, and estate beneficiaries: if a property you once owned (or inherited) was sold at a tax sale, there's a real chance money is still sitting out there with your name on it. <a href="#book">Book a free 20-minute check</a> — it costs nothing to find out.</p>
 </section>
 
 <div class="bands">
@@ -191,21 +202,6 @@
   </div>
 </section>
 
-
-<section id="firms" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-  <div class="inner" style="max-width:1080px;margin:0 auto;padding:56px 24px">
-    <h2 style="font-size:1.8rem;margin-bottom:10px">For CPA firms: overflow tax-season capacity</h2>
-    <p style="max-width:720px;color:var(--ink2)">Running a practice and drowning in January? I take returns off your plate &mdash; prepared in your software or mine, workpapers included, under your review.</p>
-    <ul style="margin:16px 0 0 20px;color:var(--ink2);line-height:1.9">
-      <li>Individual (1040), C corp (1120), S corp (1120S), partnership (1065)</li>
-      <li>Active IRS PTIN &middot; 70+ returns filed &middot; MBA (Finance, UIUC Gies) + MS Accountancy/Taxation in progress</li>
-      <li>Season Jan&nbsp;15&nbsp;&ndash;&nbsp;Apr&nbsp;15, 2027 &mdash; extendable into extension season</li>
-      <li>Per-return or hourly &mdash; whatever fits your margin model</li>
-    </ul>
-    <p style="margin-top:20px"><a class="btn" id="cta-firm" href="mailto:worotax.co@gmail.com?subject=Overflow%20prep%20capacity%20for%202027">Ask about 2027 season capacity</a></p>
-  </div>
-</section>
-
 <div class="book" id="book">
   <div class="inner">
     <div>
@@ -220,26 +216,8 @@
 <footer>
   <div class="foot">
     <div><strong>Woro Tax and Accounting</strong> · Spring, TX · Serving clients remotely, nationwide</div>
-    <div><a href="mailto:worotax.co@gmail.com" style="color:#c9d6e4">worotax.co@gmail.com</a> · (847) 528-0491</div>
+    <div>andy@worotax.com · (847) 528-0491</div>
   </div>
 </footer>
-
-<script>
-// Free channel tracking: folds ?utm_source=...&utm_campaign=... from the URL
-// into the mailto subject so inbound emails self-identify their channel.
-(function(){
-  try{
-    var p = new URLSearchParams(location.search);
-    var tag = [p.get('utm_source'), p.get('utm_campaign')].filter(Boolean).join('/');
-    if(!tag) return;
-    document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){
-      if(a.href.indexOf('subject=') === -1){
-        a.href = a.href + (a.href.indexOf('?') === -1 ? '?subject=Inquiry' : '&subject=Inquiry');
-      }
-      a.href = a.href.replace(/subject=([^&]*)/, 'subject=$1 [' + encodeURIComponent(tag) + ']');
-    });
-  }catch(e){}
-})();
-</script>
 </body>
 </html>
